@@ -37,7 +37,7 @@ const alleyLoad=new GLTFLoader();alleyLoad.load(mapUrls.mesh,gltf=>{const alleyR
 function resize(){renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix()}addEventListener('resize',resize);resize();
 }
 const enemyMat=mat(0x793746,.74,.08),skinMat=mat(0xb98167,.85),weaponMat=mat(0x182230,.35,.55),weaponEdge=mat(0x62eaff,.28,.55,0x0b3840);
-const enemyModel=new THREE.Group();
+const enemyModel=new THREE.Group();enemyModel.scale.setScalar(.9);
 const suit=mat(0x343e48,.89),armor=mat(0x505b65,.57,.32),trim=mat(0x1e252d,.72,.2),accent=mat(0xb93860,.55,.18),visorMat=mat(0x213a48,.18,.68);
 function bodySurface(parent,material,rings,segments=12){
  const v=[],idx=[];
